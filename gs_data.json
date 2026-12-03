@@ -1,18 +1,18 @@
 {
-  "citedby": 1618,
-  "updated": "2026-11-30T04:38:09.727917+00:00",
+  "citedby": 1637,
+  "updated": "2026-12-03T22:24:32.990496+00:00",
   "publications": {
     "ngEXyLkAAAAJ:u-x6o8ySG0sC": {
       "title": "LangSplat: 3d language gaussian splatting",
-      "num_citations": 846
+      "num_citations": 855
     },
     "ngEXyLkAAAAJ:2osOgNQ5qMEC": {
       "title": "Gaussian in the Wild: 3D Gaussian Splatting for Unconstrained Image Collections",
-      "num_citations": 205
+      "num_citations": 207
     },
     "ngEXyLkAAAAJ:_FxGoFyzp5QC": {
       "title": "LangSplatV2: High-dimensional 3D Language Gaussian Splatting with 450+ FPS",
-      "num_citations": 70
+      "num_citations": 71
     },
     "ngEXyLkAAAAJ:YsMSGLbcyi4C": {
       "title": "4D LangSplat: 4D Language Gaussian Splatting via Multimodal Large Language Models",
@@ -20,19 +20,19 @@
     },
     "ngEXyLkAAAAJ:IjCSPb-OGe4C": {
       "title": "Hdr-gs: Efficient high dynamic range novel view synthesis at 1000x speed via gaussian splatting",
+      "num_citations": 52
+    },
+    "ngEXyLkAAAAJ:W7OEmFMy1HYC": {
+      "title": "HRAvatar: High-Quality and Relightable Gaussian Head Avatar",
       "num_citations": 50
     },
     "ngEXyLkAAAAJ:d1gkVwhDpl0C": {
       "title": "Animatable 3d gaussian: Fast and high-quality reconstruction of multiple human avatars",
       "num_citations": 49
     },
-    "ngEXyLkAAAAJ:W7OEmFMy1HYC": {
-      "title": "HRAvatar: High-Quality and Relightable Gaussian Head Avatar",
-      "num_citations": 48
-    },
     "ngEXyLkAAAAJ:UebtZRa9Y70C": {
       "title": "Langsurf: Language-embedded surface gaussians for 3d scene understanding",
-      "num_citations": 40
+      "num_citations": 41
     },
     "ngEXyLkAAAAJ:eQOLeE2rZwMC": {
       "title": "GUAVA: Generalizable Upper Body 3D Gaussian Avatar",
@@ -40,7 +40,7 @@
     },
     "ngEXyLkAAAAJ:Se3iqnhoufwC": {
       "title": "MeshCoder: LLM-Powered Structured Mesh Code Generation from Point Clouds",
-      "num_citations": 32
+      "num_citations": 33
     },
     "ngEXyLkAAAAJ:roLk4NBRz8UC": {
       "title": "Quantifying and Alleviating Co-Adaptation in Sparse-View 3D Gaussian Splatting",
@@ -56,7 +56,7 @@
     },
     "ngEXyLkAAAAJ:WF5omc3nYNoC": {
       "title": "Orv: 4d occupancy-centric robot video generation",
-      "num_citations": 24
+      "num_citations": 25
     },
     "ngEXyLkAAAAJ:9yKSN-GCB0IC": {
       "title": "High-Fidelity 3D Head Avatars Reconstruction through Spatially-Varying Expression Conditioned Neural Radiance Field",
