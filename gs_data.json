@@ -1,22 +1,22 @@
 {
-  "citedby": 1637,
-  "updated": "2026-12-04T11:44:28.977521+00:00",
+  "citedby": 1655,
+  "updated": "2026-12-06T04:24:45.711789+00:00",
   "publications": {
     "ngEXyLkAAAAJ:u-x6o8ySG0sC": {
       "title": "LangSplat: 3d language gaussian splatting",
-      "num_citations": 855
+      "num_citations": 863
     },
     "ngEXyLkAAAAJ:2osOgNQ5qMEC": {
       "title": "Gaussian in the Wild: 3D Gaussian Splatting for Unconstrained Image Collections",
-      "num_citations": 207
+      "num_citations": 209
     },
     "ngEXyLkAAAAJ:_FxGoFyzp5QC": {
       "title": "LangSplatV2: High-dimensional 3D Language Gaussian Splatting with 450+ FPS",
-      "num_citations": 71
+      "num_citations": 72
     },
     "ngEXyLkAAAAJ:YsMSGLbcyi4C": {
       "title": "4D LangSplat: 4D Language Gaussian Splatting via Multimodal Large Language Models",
-      "num_citations": 60
+      "num_citations": 61
     },
     "ngEXyLkAAAAJ:IjCSPb-OGe4C": {
       "title": "Hdr-gs: Efficient high dynamic range novel view synthesis at 1000x speed via gaussian splatting",
@@ -28,11 +28,11 @@
     },
     "ngEXyLkAAAAJ:d1gkVwhDpl0C": {
       "title": "Animatable 3d gaussian: Fast and high-quality reconstruction of multiple human avatars",
-      "num_citations": 49
+      "num_citations": 50
     },
     "ngEXyLkAAAAJ:UebtZRa9Y70C": {
       "title": "Langsurf: Language-embedded surface gaussians for 3d scene understanding",
-      "num_citations": 41
+      "num_citations": 42
     },
     "ngEXyLkAAAAJ:eQOLeE2rZwMC": {
       "title": "GUAVA: Generalizable Upper Body 3D Gaussian Avatar",
@@ -72,11 +72,11 @@
     },
     "ngEXyLkAAAAJ:KlAtU1dfN6UC": {
       "title": "Lucida: Parse, generate, and place for composable real-to-sim scene modeling",
-      "num_citations": 7
+      "num_citations": 9
     },
     "ngEXyLkAAAAJ:hqOjcs7Dif8C": {
       "title": "SIMART: Decomposing Monolithic Meshes into Sim-ready Articulated Assets via MLLM",
-      "num_citations": 7
+      "num_citations": 8
     },
     "ngEXyLkAAAAJ:5nxA0vEk-isC": {
       "title": "Seed3D 2.0: Advancing High-Fidelity Simulation-Ready 3D Content Generation",
@@ -84,7 +84,7 @@
     },
     "ngEXyLkAAAAJ:8k81kl-MbHgC": {
       "title": "FieryGS: In-the-Wild Fire Synthesis with Physics-Integrated Gaussian Splatting",
-      "num_citations": 4
+      "num_citations": 5
     },
     "ngEXyLkAAAAJ:ufrVoPGSRksC": {
       "title": "NOVA3D: Normal Aligned Video Diffusion Model for Single Image to 3D Generation",
