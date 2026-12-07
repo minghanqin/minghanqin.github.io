@@ -1,18 +1,18 @@
 {
-  "citedby": 1655,
-  "updated": "2026-12-06T04:24:45.711789+00:00",
+  "citedby": 1667,
+  "updated": "2026-12-07T04:46:27.570121+00:00",
   "publications": {
     "ngEXyLkAAAAJ:u-x6o8ySG0sC": {
       "title": "LangSplat: 3d language gaussian splatting",
-      "num_citations": 863
+      "num_citations": 869
     },
     "ngEXyLkAAAAJ:2osOgNQ5qMEC": {
       "title": "Gaussian in the Wild: 3D Gaussian Splatting for Unconstrained Image Collections",
-      "num_citations": 209
+      "num_citations": 210
     },
     "ngEXyLkAAAAJ:_FxGoFyzp5QC": {
       "title": "LangSplatV2: High-dimensional 3D Language Gaussian Splatting with 450+ FPS",
-      "num_citations": 72
+      "num_citations": 74
     },
     "ngEXyLkAAAAJ:YsMSGLbcyi4C": {
       "title": "4D LangSplat: 4D Language Gaussian Splatting via Multimodal Large Language Models",
@@ -72,11 +72,11 @@
     },
     "ngEXyLkAAAAJ:KlAtU1dfN6UC": {
       "title": "Lucida: Parse, generate, and place for composable real-to-sim scene modeling",
-      "num_citations": 9
+      "num_citations": 10
     },
     "ngEXyLkAAAAJ:hqOjcs7Dif8C": {
       "title": "SIMART: Decomposing Monolithic Meshes into Sim-ready Articulated Assets via MLLM",
-      "num_citations": 8
+      "num_citations": 10
     },
     "ngEXyLkAAAAJ:5nxA0vEk-isC": {
       "title": "Seed3D 2.0: Advancing High-Fidelity Simulation-Ready 3D Content Generation",
