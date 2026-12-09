@@ -1,6 +1,6 @@
 {
-  "citedby": 1667,
-  "updated": "2026-12-07T04:46:27.570121+00:00",
+  "citedby": 1668,
+  "updated": "2026-12-09T08:05:26.041444+00:00",
   "publications": {
     "ngEXyLkAAAAJ:u-x6o8ySG0sC": {
       "title": "LangSplat: 3d language gaussian splatting",
@@ -8,7 +8,7 @@
     },
     "ngEXyLkAAAAJ:2osOgNQ5qMEC": {
       "title": "Gaussian in the Wild: 3D Gaussian Splatting for Unconstrained Image Collections",
-      "num_citations": 210
+      "num_citations": 211
     },
     "ngEXyLkAAAAJ:_FxGoFyzp5QC": {
       "title": "LangSplatV2: High-dimensional 3D Language Gaussian Splatting with 450+ FPS",
